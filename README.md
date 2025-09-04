@@ -20,16 +20,16 @@ A modern and responsive shopping cart web app built with **React**, **Vite**, **
 
 ## 📸 Screenshots
 
-![Login Page](screenshots/login.png)
-![Product Page](screenshots/products.png)
-![Cart Page](screenshots/cart.png)
+![Login Page](screenshots/Login.png)
+![Product Page](screenshots/Products.png)
+![Cart Page](screenshots/Cart.png)
 
 ---
 
 ## 🚀 Live Demo
 
-🌐 [Live Website (Netlify/Vercel)](https://your-deployed-site.netlify.app)  
-🔗 [GitHub Repository](https://github.com/your-username/shopease)
+🌐 [Live Website (Vercel)](https://react-auth-cart-app.vercel.app/)  
+🔗 [GitHub Repository](https://github.com/rajdeepkumar2743/react-auth-cart-app.git)
 
 ---
 
@@ -46,7 +46,7 @@ A modern and responsive shopping cart web app built with **React**, **Vite**, **
 ## 🛠️ Run Locally
 
 ```bash
-git clone https://github.com/your-username/shopease.git
-cd shopease
+git clone https://github.com/rajdeepkumar2743/react-auth-cart-app.git
+cd react-auth-cart-app
 npm install
 npm run dev
